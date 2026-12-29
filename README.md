@@ -1,5 +1,5 @@
 # About Me
- I am a Software Engineering student at FPT University, pursuing a Bachelor's degree in Software Engineering. I am passionate about software development and continuously working to strengthen my technical knowledge and practical engineering skills.
+Junior Software Engineering student at FPT University (Ho Chi Minh City Campus), focused on the principles and practices of modern software engineering. My technical interests include backend development, full-stack application development, software architecture, and infrastructure engineering, with an emphasis on designing reliable, maintainable, and scalable software systems.
 
 **Education:**
 - FPT University (HCMC Campus)
