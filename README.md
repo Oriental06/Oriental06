@@ -1,19 +1,18 @@
 # About Me
+ I am a Software Engineering student at FPT University, pursuing a Bachelor's degree in Software Engineering. I am passionate about software development and continuously working to strengthen my technical knowledge and practical engineering skills.
 
-I am a Software Engineering student at FPT University, pursuing a Bachelor's degree in Software Engineering. I am passionate about software development and continuously working to strengthen my technical knowledge and practical engineering skills.
-
-**Education**
+**Education:**
 - FPT University (HCMC Campus)
 - Bachelor of Software Engineering
 - Expected Graduation: March 2028
 
-**Technical Interests**
+**Technical Interests:**
 - Backend Development
 - Software Architecture & System Design
 - Cloud Computing & Infrastructure
 - Open-source Technologies
 
-**Development Focus**
+**Development Focus:**
 - Designing and developing maintainable software systems.
 - Building backend services and RESTful APIs.
 - Exploring scalable application architectures.
