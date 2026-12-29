@@ -19,7 +19,7 @@ Junior Software Engineering student at FPT University (Ho Chi Minh City Campus),
 - Building backend services and RESTful APIs.
 - Exploring scalable application architectures.
 
-## Socials:
+# Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/oriental06) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/oriental06) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/33407922) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nmquocthang@gmail.com) 
 
 # Tech Stack:
