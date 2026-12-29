@@ -1,4 +1,4 @@
-![ ](./1313226.jpg)
+![ ](469881448_1663188784542962_9022331465912636749_n.jpg)
 
 # About Me
 Junior Software Engineering student at FPT University (Ho Chi Minh City Campus), focused on the principles and practices of modern software engineering. My technical interests include backend development, full-stack application development, software architecture, and infrastructure engineering, with an emphasis on designing reliable, maintainable, and scalable software systems.
