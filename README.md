@@ -1,10 +1,22 @@
-# About Me:
+# About Me
+
 I am a Software Engineering student at FPT University, pursuing a Bachelor's degree in Software Engineering. I am passionate about software development and continuously working to strengthen my technical knowledge and practical engineering skills.
-**- Education:** FPT University (HCMC Campus) - Bachelor of Software Engineering - March 2028 (Expected Graduation)
-**- Technical Interests:** Backend Development, Software Architecture & System Design, Cloud Computing & Infrastructure, Open-source Technologies
-**-Development Focus:** + Designing and developing maintainable software systems
-                        + Building backend services and RESTful APIs
-                        + Exploring scalable application architectures
+
+**Education**
+- FPT University (HCMC Campus)
+- Bachelor of Software Engineering
+- Expected Graduation: March 2028
+
+**Technical Interests**
+- Backend Development
+- Software Architecture & System Design
+- Cloud Computing & Infrastructure
+- Open-source Technologies
+
+**Development Focus**
+- Designing and developing maintainable software systems.
+- Building backend services and RESTful APIs.
+- Exploring scalable application architectures.
 
 ## Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/oriental06) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/oriental06) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/33407922) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nmquocthang@gmail.com) 
