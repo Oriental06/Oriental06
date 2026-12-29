@@ -1,3 +1,5 @@
+![**Furina**](https://pin.it/1NekJCtIr)
+
 # About Me
 Junior Software Engineering student at FPT University (Ho Chi Minh City Campus), focused on the principles and practices of modern software engineering. My technical interests include backend development, full-stack application development, software architecture, and infrastructure engineering, with an emphasis on designing reliable, maintainable, and scalable software systems.
 
